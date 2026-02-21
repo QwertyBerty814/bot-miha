@@ -19,8 +19,8 @@ const HEADLESS = true;
 
 // ====== DISCORD (уведомления) ======
 const DISCORD_WEBHOOK =
-  "https://discord.com/api/webhooks/1470341874563940498/5OjK0mcdyYjDCaimUUjZnGbLlKm--ttnJoGFZtRQWlIOVorC7_rV-5ILe0JP4wxEWfor";
-const DISCORD_ROLE_ID = "1470322549224378450";
+  "https://discord.com/api/webhooks/1474769159886999624/vktVfguu3toXf-L2CsFGeZ9QAQeE8niAq8kiuFE-lZ3kfSx_st9xXyWi43vjkq9nKnZw";
+const DISCORD_ROLE_ID = "1474769621058846751";
 
 // ====== SAFETY ======
 process.on("unhandledRejection", err => {
@@ -206,4 +206,5 @@ async function ensureSiteAuth(context, page) {
 
     await new Promise(r => setTimeout(r, CHECK_INTERVAL));
   }
+
 })();
